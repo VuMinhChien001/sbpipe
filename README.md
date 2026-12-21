@@ -1,4 +1,4 @@
-# SBPIPE - Đồ án Mini Project Lập trình Driver Linux
+# SBPIPE - Mini Project Lập trình Driver Linux
 
 ## 1. Giới thiệu dự án
 
