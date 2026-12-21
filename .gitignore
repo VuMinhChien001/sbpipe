@@ -1,0 +1,21 @@
+# Kernel module build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.order
+*.symvers
+.*.cmd
+.tmp_versions/
+
+# Python
+__pycache__/
+*.pyc
+
+# Runtime logs
+*.log
+
+# Local editor files
+*~
+*.swp
