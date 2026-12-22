@@ -240,14 +240,14 @@ Lưu ý: Script tự động không chạy lại toàn bộ các kiểm thử ch
 
 Trong lần chạy tự động gần nhất, phiên bản driver chính thức đạt kết quả:
 
-- Thời gian kiểm thử: 65,08 giây.
+- Thời gian kiểm thử: 65,09 giây.
 - Số tiến trình ghi: 4.
 - Số tiến trình đọc: 4.
-- Tổng dữ liệu nhận được: 1.846.048 byte.
-- Writer 0: 14.394 bản ghi.
-- Writer 1: 14.402 bản ghi.
-- Writer 2: 14.392 bản ghi.
-- Writer 3: 14.501 bản ghi.
+- Tổng dữ liệu nhận được: 1.737.792 byte.
+- Writer 0: 13.582 bản ghi.
+- Writer 1: 13.744 bản ghi.
+- Writer 2: 13.595 bản ghi.
+- Writer 3: 13.385 bản ghi.
 
 Chương trình không phát hiện bản ghi bị thiếu, trùng lặp hoặc sai checksum.
 
